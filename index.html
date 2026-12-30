@@ -1,228 +1,360 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>12A2 - THPT Lê Duẩn | Kỷ Niệm &amp; Tri Ân</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cẩm Nang Học Tập &amp; Góc Kỷ Niệm 12A2 - THPT Lê Duẩn</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar" id="top">
-    <div class="brand">12A2 • THPT Lê Duẩn</div>
-    <nav class="nav">
-      <a href="#gioi-thieu">Giới thiệu</a>
-      <a href="#tri-an">Tri ân</a>
-      <a href="#album">Album</a>
-      <a href="#ke-hoach">Kế hoạch</a>
-      <a href="#lien-he">Liên hệ</a>
-      <a href="#tac-gia">Tác giả</a>
-    </nav>
-  </header>
-
-  <section class="hero" id="gioi-thieu">
-    <p class="badge">Tây Ninh • Năm học 2026–2027</p>
-    <h1>Thanh Xuân 12A2 &amp; Lời Tri Ân Thầy Cô</h1>
-    <p class="lead">
-      Góc lưu giữ kỷ niệm, hành trình học tập và lời cảm ơn chân thành gửi đến tập thể sư phạm
-      Trường THPT Lê Duẩn.
-    </p>
-    <div class="actions">
-      <button type="button" id="btn-greet" class="btn primary">Nghe lời chào</button>
-      <a class="btn ghost" href="http://thptleduan.giaoductayninh.vn/" target="_blank" rel="noopener noreferrer">
-        Website trường THPT Lê Duẩn
-      </a>
-    </div>
-    <p id="greet-status" class="note"></p>
-  </section>
-
-  <main class="container">
-    <section class="card reveal" id="tri-an">
-      <h2>1. Tri ân thầy cô</h2>
-      <blockquote>
-        “Cảm ơn thầy cô đã kiên nhẫn dìu dắt 12A2 qua từng tiết học, từng mùa kiểm tra và những
-        bài học làm người. Chúc thầy cô luôn mạnh khỏe, bình an và mãi giữ ngọn lửa nghề.”
-      </blockquote>
-    </section>
-
-    <section class="card reveal" id="album">
-      <h2>2. Album kỷ niệm 12A2 (9 ảnh)</h2>
-      <p class="note">
-        Đảm bảo 9 file ảnh dưới đây nằm đúng trong thư mục <code>images/</code> của repository (phân
-        biệt chữ hoa/thường và đuôi file).
-      </p>
-      <div class="gallery">
-        <figure class="photo">
-          <img src="images/giai_dieu_tuoi_hong.jpg" alt="Giai điệu tuổi hồng - 12A2" loading="lazy" />
-          <figcaption>Giai điệu tuổi hồng</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/hoc_nhom_cau_thang.jpg" alt="Học nhóm cầu thang - 12A2" loading="lazy" />
-          <figcaption>Học nhóm cầu thang</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/van_nghe_do_12a2.jpg" alt="Văn nghệ 12A2" loading="lazy" />
-          <figcaption>Văn nghệ 12A2</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/tri_an_co_giao.jpg" alt="Tri ân cô giáo" loading="lazy" />
-          <figcaption>Tri ân cô giáo</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/lop_hoc_20_11.jpg" alt="Lớp học 20/11" loading="lazy" />
-          <figcaption>Lớp học 20/11</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/tap_the_lop_va_co.jpg" alt="Tập thể lớp và cô" loading="lazy" />
-          <figcaption>Tập thể lớp và cô</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/ky_niem_cau_thang.jpg" alt="Kỷ niệm cầu thang" loading="lazy" />
-          <figcaption>Kỷ niệm cầu thang</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/ngoai_khoa_san_truong.jpg" alt="Ngoại khóa sân trường" loading="lazy" />
-          <figcaption>Ngoại khóa sân trường</figcaption>
-        </figure>
-        <figure class="photo">
-          <img src="images/tri_an_hai_co.jpg" alt="Tri ân hai cô" loading="lazy" />
-          <figcaption>Tri ân hai cô</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="card reveal" id="ke-hoach">
-      <h2>3. Kế hoạch &amp; tư liệu học tập</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Hạng mục</th>
-              <th>Nội dung chính</th>
-              <th>Trạng thái</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Ôn tập HK2</td>
-              <td>Hệ thống đề cương &amp; bài tập trọng tâm</td>
-              <td>Đang thực hiện</td>
-            </tr>
-            <tr>
-              <td>Dự án Tin học</td>
-              <td>Xuất bản GitHub Pages &amp; kiểm tra đường dẫn</td>
-              <td>Hoàn thiện</td>
-            </tr>
-            <tr>
-              <td>Hoạt động lớp</td>
-              <td>Tổng hợp ảnh lưu niệm &amp; lời chúc cuối năm</td>
-              <td>Sẵn sàng</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="card reveal media-grid">
-      <div>
-        <h2>4. Góc nghe – nhìn</h2>
-        <p class="note">Bạn có thể thay link nhạc/video riêng nếu muốn phát trực tiếp.</p>
-        <audio controls preload="none">
-          <source src="nhac_lop.mp3" type="audio/mpeg" />
-          Trình duyệt không hỗ trợ phát âm thanh.
-        </audio>
-        <video controls preload="none" poster="images/tap_the_lop_va_co.jpg">
-          <source src="clip_12a2.mp4" type="video/mp4" />
-          Trình duyệt không hỗ trợ phát video.
-        </video>
-      </div>
-      <div>
-        <h2>5. Bản đồ khu vực Tây Ninh</h2>
-        <div class="map-box">
-          <iframe
-            title="Bản đồ Tây Ninh"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=106.05%2C11.25%2C106.22%2C11.40&amp;layer=mapnik"
-            loading="lazy"
-          ></iframe>
+    <!-- Header với hiệu ứng gradient động & chữ hiện dần -->
+    <header class="hero">
+        <div class="floating-shapes" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
         </div>
-      </div>
-    </section>
+        <div class="container hero-content">
+            <h1 class="animate-title">CẨM NANG HỌC TẬP &amp; GÓC KỶ NIỆM 12A2</h1>
+            <p class="subtitle"><em>Trường THPT Lê Duẩn – Tây Ninh | Niên khóa 2026–2027</em></p>
+            <nav class="navbar">
+                <a href="#gioi-thieu">Giới thiệu</a>
+                <a href="#ke-hoach">Kế hoạch &amp; Danh sách</a>
+                <a href="#thoi-khoa-bieu">Bảng lịch ôn tập</a>
+                <a href="#da-phuong-tien">Hình ảnh – Nhạc – Video</a>
+                <a href="#gop-y">Góp ý (Form)</a>
+                <a href="#tri-an">Tri ân thầy cô</a>
+                <a href="#tac-gia">Tác giả</a>
+            </nav>
+            <div class="quick-sound">
+                <button id="btn-voice-greeting" class="btn-sfx btn-voice" type="button">🎙️ Nghe lời chào bằng giọng nói</button>
+                <button id="toggle-sfx" class="btn-sfx" type="button">🔊 Âm thanh hiệu ứng: BẬT</button>
+            </div>
+            <p id="voice-status" class="voice-status" aria-live="polite"></p>
+        </div>
+    </header>
 
-    <section class="card reveal" id="lien-he">
-      <h2>6. Gửi lời nhắn cho 12A2</h2>
-      <form id="feedback-form" class="form">
-        <label>
-          Tên của bạn
-          <input type="text" id="sender-name" required placeholder="Nhập họ tên..." />
-        </label>
-        <label>
-          Lời nhắn
-          <textarea id="sender-msg" rows="3" required placeholder="Viết lời chúc hoặc góp ý..."></textarea>
-        </label>
-        <button type="submit" class="btn primary">Gửi lời nhắn</button>
-      </form>
-      <p id="form-status" class="note"></p>
-    </section>
+    <main class="container">
+        <!-- 1. Định dạng chữ & Liên kết trường -->
+        <section id="gioi-thieu" class="card reveal">
+            <h2>1. Giới thiệu chung</h2>
+            <p>
+                Chào mừng thầy cô và các bạn đến với trang web của nhóm lớp <strong>12A2</strong>!
+                Đây là sản phẩm tổng hợp môn Tin học (HK2 – TX1) được thiết kế nhằm chia sẻ
+                <u>tài liệu ôn tập D07</u>, lưu giữ <em>kỷ niệm cuối cấp</em> và kết nối thông tin với
+                cổng thông tin chính thức của nhà trường.
+            </p>
+            <p class="highlight-box">
+                <mark>Lưu ý quan trọng:</mark> Mọi thông báo thi cử và lịch học chính thức đều được cập nhật tại website trường:
+                <a href="http://thptleduan.giaoductayninh.vn/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                    Truy cập Trường THPT Lê Duẩn (Tây Ninh)
+                </a>
+            </p>
+        </section>
 
-    <section class="card" id="tac-gia">
-      <h2>7. Thông tin tác giả</h2>
-      <ul class="authors">
-        <li><strong>Thành viên 1:</strong> Võ Hoàng Yến — Lớp 12A2, THPT Lê Duẩn</li>
-        <li><strong>Thành viên 2:</strong> Phạm Thái Quỳnh Anh — Lớp 12A2, THPT Lê Duẩn</li>
-      </ul>
-      <p>
-        Liên kết trường:
-        <a href="http://thptleduan.giaoductayninh.vn/" target="_blank" rel="noopener noreferrer">
-          thptleduan.giaoductayninh.vn
-        </a>
-      </p>
-    </section>
-  </main>
+        <!-- 2. Danh sách -->
+        <section id="ke-hoach" class="card reveal">
+            <h2>2. Danh sách mục tiêu &amp; hoạt động lớp 12A2</h2>
+            <div class="grid-2">
+                <div>
+                    <h3>Danh sách không thứ tự (Ôn thi &amp; Kỹ năng)</h3>
+                    <ul>
+                        <li>Hệ thống kiến thức <strong>Toán – Hóa – Anh (D07)</strong>.</li>
+                        <li>Luyện đề thi <em>Đánh giá năng lực</em> theo chuyên đề.</li>
+                        <li>Rèn kỹ năng làm việc nhóm và thuyết trình.</li>
+                        <li>Tự học Tin học: HTML, CSS, GitHub Pages.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Danh sách có thứ tự (Lộ trình nộp bài)</h3>
+                    <ol>
+                        <li>Hoàn thiện nội dung văn bản và liên kết.</li>
+                        <li>Thiết kế bảng biểu, biểu mẫu và nhúng bản đồ.</li>
+                        <li>Tách CSS riêng, chèn ảnh – nhạc – video.</li>
+                        <li>Đăng GitHub Pages và gửi link vào Sheet lớp.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
 
-  <footer class="footer">
-    <span>© 12A2 • THPT Lê Duẩn, Tây Ninh</span>
-    <a href="#top">Lên đầu trang ↑</a>
-  </footer>
+        <!-- 3. Bảng -->
+        <section id="thoi-khoa-bieu" class="card reveal">
+            <h2>3. Bảng kế hoạch ôn tập &amp; hoàn thiện dự án</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Thứ / Giai đoạn</th>
+                            <th>Môn / Phần việc</th>
+                            <th>Nội dung trọng tâm</th>
+                            <th>Trạng thái</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Thứ Hai – Thứ Tư</td>
+                            <td>Toán &amp; Hóa</td>
+                            <td>Giải đề trắc nghiệm, tổng hợp công thức</td>
+                            <td>Đang thực hiện</td>
+                        </tr>
+                        <tr>
+                            <td>Thứ Năm – Thứ Sáu</td>
+                            <td>Tiếng Anh &amp; Tin học</td>
+                            <td>Từ vựng – đọc hiểu, kiểm tra giao diện web</td>
+                            <td>Đang thực hiện</td>
+                        </tr>
+                        <tr>
+                            <td>Cuối tuần</td>
+                            <td>Tổng duyệt 12A2</td>
+                            <td>Rà soát ảnh, link trường và lời tri ân</td>
+                            <td>Sẵn sàng</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
-  <script>
-    // Lời chào giọng nói
-    const btnGreet = document.getElementById("btn-greet");
-    const greetStatus = document.getElementById("greet-status");
-    btnGreet?.addEventListener("click", () => {
-      const text = "Xin chào thầy cô và các bạn, chào mừng đến với trang kỷ niệm lớp 12A2 trường THPT Lê Duẩn.";
-      if ("speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = "vi-VN";
-        window.speechSynthesis.speak(utter);
-        greetStatus.textContent = "Đang phát lời chào...";
-      } else {
-        greetStatus.textContent = text;
-      }
-    });
+        <!-- 4. Đa phương tiện & Bản đồ Iframe -->
+        <section id="da-phuong-tien" class="card reveal">
+            <h2>4. Hình ảnh – Nhạc – Video &amp; Bản đồ</h2>
+            <div class="gallery gallery-album">
+                <figure class="img-card">
+                    <img src="images/giai_dieu_tuoi_hong.jpg" alt="Giai điệu tuổi hồng 12A2" loading="lazy">
+                    <figcaption>Giai điệu tuổi hồng (ảnh 1)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/hoc_nhom_cau_thang.jpg" alt="Học nhóm cầu thang 12A2" loading="lazy">
+                    <figcaption>Học nhóm cầu thang (ảnh 2)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/van_nghe_do_12a2.jpg" alt="Văn nghệ 12A2" loading="lazy">
+                    <figcaption>Văn nghệ 12A2 (ảnh 3)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/tri_an_co_giao.jpg" alt="Tri ân cô giáo" loading="lazy">
+                    <figcaption>Tri ân cô giáo (ảnh 4)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/lop_hoc_20_11.jpg" alt="Lớp học 20/11" loading="lazy">
+                    <figcaption>Lớp học 20/11 (ảnh 5)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/tap_the_lop_va_co.jpg" alt="Tập thể lớp và cô" loading="lazy">
+                    <figcaption>Tập thể lớp và cô (ảnh 6)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/ky_niem_cau_thang.jpg" alt="Kỷ niệm cầu thang" loading="lazy">
+                    <figcaption>Kỷ niệm cầu thang (ảnh 7)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/ngoai_khoa_san_truong.jpg" alt="Ngoại khóa sân trường" loading="lazy">
+                    <figcaption>Ngoại khóa sân trường (ảnh 8)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/tri_an_hai_co.jpg" alt="Tri ân cô giáo &amp; kỷ niệm cuối năm" loading="lazy">
+                    <figcaption>Tri ân cô giáo &amp; kỷ niệm cuối năm (ảnh 9)</figcaption>
+                </figure>
+                <figure class="img-card">
+                    <img src="images/ky_niem_lop_10.jpg" alt="Khoảnh khắc bổ sung của tập thể lớp 12A2" loading="lazy">
+                    <figcaption>Khoảnh khắc bổ sung tập thể lớp 12A2 (ảnh 10)</figcaption>
+                </figure>
+            </div>
 
-    // Hiệu ứng cuộn hiện dần
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
+            <div class="grid-2 media-extra">
+                <div>
+                    <h3>Nhạc &amp; Video lớp</h3>
+                    <audio controls preload="none">
+                        <source src="nhac_lop.mp3" type="audio/mpeg">
+                        Trình duyệt không hỗ trợ phát nhạc.
+                    </audio>
+                    <video controls preload="none" poster="images/tap_the_lop_va_co.jpg">
+                        <source src="clip_12a2.mp4" type="video/mp4">
+                        Trình duyệt không hỗ trợ phát video.
+                    </video>
+                </div>
+                <div>
+                    <h3>Bản đồ khu vực Tây Ninh (Iframe)</h3>
+                    <div class="map-wrap">
+                        <iframe
+                            title="Bản đồ khu vực Tây Ninh"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=106.05%2C11.25%2C106.22%2C11.40&amp;layer=mapnik"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Tri ân thầy cô -->
+        <section id="tri-an" class="card tribute-card reveal">
+            <h2>5. Lời tri ân thầy cô</h2>
+            <p class="tribute-quote">
+                “Chúng em xin gửi lời cảm ơn sâu sắc đến quý thầy cô trường THPT Lê Duẩn đã luôn tận tâm
+                chỉ bảo, truyền cảm hứng và đồng hành cùng tập thể 12A2 trong suốt chặng đường thanh xuân.”
+            </p>
+            <p class="tribute-sign">— Tập thể học sinh lớp 12A2</p>
+        </section>
+
+        <!-- 6. Form góp ý -->
+        <section id="gop-y" class="card reveal">
+            <h2>6. Biểu mẫu góp ý &amp; nhận tài liệu</h2>
+            <form id="feedback-form" class="form-grid">
+                <label>
+                    Họ và tên
+                    <input type="text" id="fb-name" required placeholder="Nhập họ tên...">
+                </label>
+                <label>
+                    Email
+                    <input type="email" id="fb-email" required placeholder="email@example.com">
+                </label>
+                <label>
+                    Chủ đề
+                    <select id="fb-topic">
+                        <option value="Tài liệu D07">Tài liệu D07</option>
+                        <option value="Góp ý giao diện">Góp ý giao diện</option>
+                        <option value="Lời chúc thầy cô">Lời chúc thầy cô</option>
+                    </select>
+                </label>
+                <label>
+                    Nội dung
+                    <textarea id="fb-content" rows="3" required placeholder="Viết lời nhắn..."></textarea>
+                </label>
+                <button type="submit" class="btn-submit">Gửi góp ý</button>
+            </form>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+        </section>
+
+        <!-- 7. Thông tin tác giả -->
+        <section id="tac-gia" class="card author-card">
+            <h2>7. Thông tin tác giả</h2>
+            <ul>
+                <li><strong>Thành viên 1:</strong> Võ Hoàng Yến – Lớp 12A2, THPT Lê Duẩn</li>
+                <li><strong>Thành viên 2:</strong> Phạm Thái Quỳnh Anh – Lớp 12A2, THPT Lê Duẩn</li>
+                <li><strong>Giáo viên hướng dẫn:</strong> Thầy Minh Thiện</li>
+            </ul>
+            <p>
+                Website nhà trường:
+                <a href="http://thptleduan.giaoductayninh.vn/" target="_blank" rel="noopener noreferrer">
+                    http://thptleduan.giaoductayninh.vn/
+                </a>
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026–2027 Lớp 12A2 – Trường THPT Lê Duẩn, Tây Ninh</p>
+    </footer>
+
+    <button id="scroll-top" class="scroll-top" type="button" aria-label="Lên đầu trang">↑</button>
+
+    <script>
+        // 1. Âm thanh hiệu ứng nhẹ bằng Web Audio API
+        let sfxEnabled = true;
+        const toggleSfxBtn = document.getElementById('toggle-sfx');
+        let audioCtx = null;
+
+        function playTone(freq = 520, duration = 0.08, type = 'sine', gainVal = 0.06) {
+            if (!sfxEnabled) return;
+            try {
+                audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.value = freq;
+                gain.gain.value = gainVal;
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + duration);
+            } catch (_) {}
+        }
+
+        toggleSfxBtn.addEventListener('click', () => {
+            sfxEnabled = !sfxEnabled;
+            toggleSfxBtn.textContent = sfxEnabled ? '🔊 Âm thanh hiệu ứng: BẬT' : '🔇 Âm thanh hiệu ứng: TẮT';
+            if (sfxEnabled) playTone(660, 0.09);
         });
-      },
-      { threshold: 0.12 }
-    );
-    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 
-    // Form phản hồi cục bộ
-    const form = document.getElementById("feedback-form");
-    const statusEl = document.getElementById("form-status");
-    form?.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const name = document.getElementById("sender-name").value.trim();
-      statusEl.textContent = `Đã ghi nhận lời nhắn của ${name} trên trình duyệt.`;
-      form.reset();
-    });
-  </script>
+        // 2. Cuộn hiện dần
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+        // 3. Form góp ý
+        const fbForm = document.getElementById('feedback-form');
+        const fbStatus = document.getElementById('form-status');
+        fbForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('fb-name').value.trim();
+            playTone(740, 0.12);
+            fbStatus.textContent = `Cảm ơn ${name}! Góp ý của bạn đã được ghi nhận trên trình duyệt.`;
+            fbForm.reset();
+        });
+
+        // 4. Nút lên đầu trang
+        const scrollTopBtn = document.getElementById('scroll-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+        scrollTopBtn.addEventListener('click', () => {
+            playTone(440, 0.07, 'sine', 0.05);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // 5. Giọng nói thật bằng Web Speech API
+        const voiceBtn = document.getElementById('btn-voice-greeting');
+        const voiceStatus = document.getElementById('voice-status');
+        const greetingText = "Xin chào thầy cô và các bạn đã đến với Cẩm nang học tập và Góc kỷ niệm lớp 12A2, trường Trung học phổ thông Lê Duẩn, Tây Ninh! Chúng em xin gửi lời cảm ơn chân thành đến tất cả quý thầy cô đã tận tâm dạy dỗ chúng em!";
+
+        function speakGreeting() {
+            if (!('speechSynthesis' in window)) {
+                voiceStatus.textContent = "Trình duyệt này chưa hỗ trợ đọc giọng nói.";
+                return;
+            }
+            window.speechSynthesis.cancel();
+            const utter = new SpeechSynthesisUtterance(greetingText);
+            utter.lang = 'vi-VN';
+            utter.rate = 0.95;
+            utter.pitch = 1.05;
+
+            const voices = window.speechSynthesis.getVoices();
+            const viVoice = voices.find(v => v.lang.toLowerCase().includes('vi'));
+            if (viVoice) utter.voice = viVoice;
+
+            utter.onstart = () => {
+                voiceStatus.textContent = "🗣️ Đang phát lời chào...";
+                voiceBtn.textContent = "⏹️ Dừng lời chào";
+            };
+            utter.onend = utter.onerror = () => {
+                voiceStatus.textContent = "";
+                voiceBtn.textContent = "🎙️ Nghe lời chào bằng giọng nói";
+            };
+
+            window.speechSynthesis.speak(utter);
+        }
+
+        voiceBtn.addEventListener('click', () => {
+            if (window.speechSynthesis && window.speechSynthesis.speaking) {
+                window.speechSynthesis.cancel();
+                voiceStatus.textContent = "";
+                voiceBtn.textContent = "🎙️ Nghe lời chào bằng giọng nói";
+            } else {
+                speakGreeting();
+            }
+        });
+    </script>
 </body>
 </html>
+
+  
+
+   
+          
